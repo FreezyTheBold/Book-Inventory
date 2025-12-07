@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body { 
+    width: 600px;
+    margin: 0 auto;
+    height: 500px;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
+    color: #333;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+}
+
+
+tr[class="read"] {
+  background-image: linear-gradient(to bottom, lightgreen 80%, white);
+  height: 50px;
+  width: 60px;
+  
+  
+}
+tr[class="in-progress"] {
+  background-image: linear-gradient(to bottom, orange 80%, white);
+  height: 50px;
+  width: 60px;  
+
+}
+tr[class="to-read"] {
+  background-image: linear-gradient(to bottom, gray, white);
+  height: 50px;
+  width: 60px;
+}
+
+span {
+  display: inline-block;
+}
+
+.status {
+  width: 90px !important;
+}
+
+
+tr[class="to-read"] span[class="status"] {
+  border: 2px solid red;
+  background-image: linear-gradient(red);
+  border-radius: 40px;
+  width: 80px;
+  height: 29px;
+}
+tr[class="read"] span[class="status"] {
+  border: 2px solid green;
+  background-image: linear-gradient(hsl(120, 75%, 75%), hsl(120, 75%, 50%));
+  border-radius: 40px;
+  width: 80px;
+  height: 29px;
+  
+}
+tr[class="in-progress"] span[class="status"] {
+  border: 2px solid yellow;
+  background-image: linear-gradient(yellow);
+  border-radius: 40px;
+  width: 80px;
+  height: 29px;
+}
+
+span[class="status"], span[class^="rate"] {
+  height: 40px;
+  width: 100px;
+  padding: 5px;
+  text-align: center;
+  vertical-align: middle;
+} 
+
+span[class^="rate"] > span {
+  border: 2px solid yellow;
+  border-radius: 50px;
+  margin: 2px;
+  height: 20px;
+  width: 20px;
+  padding: 1px; 
+  background-color: yellow;
+}
+
+span[class~="one"] > :first-child {
+  background-image: linear-gradient(green);
+}
+span[class~="two"] > :first-child,
+span[class~="two"] > :nth-child(2) {
+  background-image: linear-gradient(green);
+}
+span[class~="three"] > span {
+  background-image: linear-gradient(green);
+}
+
+td {
+  text-align: center;
+  padding: 0 10px;  
+}
+
+td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+
+
